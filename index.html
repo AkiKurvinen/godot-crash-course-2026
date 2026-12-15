@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fi">
 
 <head>
     <meta charset="UTF-8">
@@ -20,6 +20,9 @@
         <h2>Projektin kasaus Godotissa</h2>
         <ul>
             <li>Luo uusi projekti Godotissa</li>
+            <li>Luo main scene, 3D kohtaus johon peli rakennetaan</li>
+            <li>Lisää tasainen maa, CSGBox3D ja rastita Use Collision</li>
+            <li>CSGBox3D kokoa voi muuttaa ja siitä voi tehdä kopioita seiniksi ja esteiksi</li>
             <li>
                 Tutustu "car", eli "auto" tyyppisen pelihahmon ohjaukseen
                 <ul>
@@ -27,17 +30,21 @@
                     <li>Node Tree kertoo objektirakenteen Godotissa</li>
                     <li>Klikkaa "Test now" ja paina pelissä numeroa 4 testataksesi ohjausta käytännössä</li>
                     <li>Auton ja kameran ohjauskoodi: <code>car_controller.gd</code></li>
-                    <li>Selaimen ohjaus (varo pudotessasi): <code>browser_input_fixes.gd</code></li>
+                    <li>Selaimen ohjaus (varoita poistuessa): <code>browser_input_fixes.gd</code></li>
                 </ul>
             </li>
-            <li>Lisää tarvittaessa 3D-malli hahmolle tai ajoneuvolle</li>
             <li>
-                Voit käyttää myös muita lähteitä asseteille. Projektissa on esimerkkimallit:
+                Lisää3D-malli ajoneuvolle
                 <ul>
-                    <li><a href="models/character.glb">models/character.glb</a></li>
                     <li><a href="models/car.glb">models/car.glb</a></li>
+                    <li>Voit käyttää myös muita lähteitä asseteille.</li>
                 </ul>
             </li>
+            <li>Tuplaklikkaa car.glb ja esikatsele 3D mallia, määritä Root Type: RigidBody3D</li>
+            <li>Luo autosta pelihahmo car.glb -&gt; New inherited scene...</li>
+            <li>Lisää tarvittavat koodit ja muut nodet kuten Camera3D</li>
+            <li>Tarkista Node tree ym. godot-player-controllers esimerkin perusteella</li>
+            <li>Testaa peliä Preview näkymässä</li>
         </ul>
 
         <h2>Julkaisu GitHub Pagesissa</h2>
