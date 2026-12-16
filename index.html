@@ -13,7 +13,17 @@
     <main>
         <h1>Godot Crash Course 2026</h1>
         <p>repo: godot-crash-course-2026</p>
+        <h2>Alkuvalmistelut</h2>
+        <ul>
+            <li>Lataa työkalut: Visual Studio Code, Git for windows, godot-crash-course-2026</li>
+            <li>Testaa komentorivillä "git" että Gitti on asentunut oikein</li>
+            <li>Aseta GitHubin kitjautumistiedot komentorivillä:</li>
+            <ul>
+                <li>git config --global user.name "GitKäyttäjänimesi"</li>
+                <li>git config --global user.email "oma.sahkoposti@email.com"</li>
+            </ul>
 
+        </ul>
         <h2>Tutustu pelimoottoreihin</h2>
         <p>Lataa ja tutustu <a href="https://godotengine.org/download/">Godot Engine -pelimoottoriin</a></p>
 
@@ -26,7 +36,8 @@
             <li>
                 Tutustu "car", eli "auto" tyyppisen pelihahmon ohjaukseen
                 <ul>
-                    <li><a href="https://tredu.github.io/godot-player-controllers-2026/">godot-player-controllers</a></li>
+                    <li><a href="https://tredu.github.io/godot-player-controllers-2026/">godot-player-controllers</a>
+                    </li>
                     <li>Node Tree kertoo objektirakenteen Godotissa</li>
                     <li>Klikkaa "Test now" ja paina pelissä numeroa 4 testataksesi ohjausta käytännössä</li>
                     <li>Auton ja kameran ohjauskoodi: <code>car_controller.gd</code></li>
@@ -49,7 +60,8 @@
 
         <h2>Julkaisu GitHub Pagesissa</h2>
         <ol>
-            <li>Tarkista, että main scene on määritetty: Project &gt; Project Settings &gt; Application &gt; Run &gt; Main Scene</li>
+            <li>Tarkista, että main scene on määritetty: Project &gt; Project Settings &gt; Application &gt; Run &gt;
+                Main Scene</li>
             <li>Tallenna muutokset "Close"</li>
             <li>Valitse Project &gt; Export...</li>
             <li>Jos web export templatea ei ole vielä asennettu: Presets-kohdassa Add... &gt; Web</li>
@@ -63,6 +75,19 @@
             <li>Odota, että deploy action valmistuu</li>
             <li>Testaa peliä selaimessa</li>
         </ol>
+        <h2>Muuta</h2>
+        <p>Tutustu, lataa ja toteuta skybox</p>
+        <p>Maan teksturointi <a href="repeatTexture.gdshader" target="_blank">repeatTexture.gdshader</a></p>
+        <p>Vesi shader: <a href="water-shader/water.gdshader" target="_blank">water.gdshader</a></p>
+        <a href="water-shader/water_normal_map.png" target="_blank">water_normal_map.png</a>
+
+        <p>Restart ja vesi kollisio</p>
+        <a href="scene_manager.gd" target="_blank">scene_manager.gd</a>
+        <pre>
+water (Area3D)
+├── CollisionShape3D
+└── CSGBox3D
+</pre>
     </main>
 </body>
 
